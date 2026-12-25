@@ -24,7 +24,7 @@
 
 ### 1. On Your Windows PC
 1. Make sure [Node.js](https://nodejs.org) (LTS) is installed on your PC.
-2. Open the `desktop-server` folder (or unzip `GlassDrop-PC-Server.zip`).
+2. Open the `desktop-server` folder.
 3. Double-click **`Start-GlassDrop.bat`**.
 4. If Windows Firewall asks for access, click **Allow** on Private networks.
 
@@ -40,7 +40,7 @@
 
 ## Using on an Office PC
 
-1. Copy **`GlassDrop-PC-Server.zip`** to your office PC and extract it.
+1. Copy the **`desktop-server`** folder to your office PC.
 2. Double-click **`Start-GlassDrop.bat`**.
 3. On your phone, disconnect from your home PC and connect to your office PC (automatically, or via **Connect via IP**).
 
