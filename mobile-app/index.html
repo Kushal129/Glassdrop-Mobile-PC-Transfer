@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>GlassDrop</title>
+    <style>
+      #gd-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #000000;
+        transition: opacity 0.28s ease-out;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+      }
+      #gd-splash.gd-hide {
+        opacity: 0;
+        pointer-events: none;
+      }
+      .gd-icon-wrap {
+        position: relative;
+        width: 84px;
+        height: 84px;
+        display: grid;
+        place-items: center;
+      }
+      .gd-pulse {
+        position: absolute;
+        inset: 0;
+        border-radius: 9999px;
+        border: 1.5px solid #22c55e;
+        opacity: 0;
+        transform: scale(0.72);
+        animation: gdPulse 1.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+        will-change: transform, opacity;
+      }
+      .gd-pulse-2 {
+        animation-delay: 0.7s;
+      }
+      @keyframes gdPulse {
+        0% { transform: scale(0.72); opacity: 0.75; }
+        100% { transform: scale(1.65); opacity: 0; }
+      }
+      .gd-title {
+        margin: 0;
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .gd-pulse { display: none; }
+      }
+    </style>
+  </head>
+  <body class="bg-black text-white antialiased selection:bg-[#22c55e]/30">
+    <div id="gd-splash" aria-hidden="true">
+      <div class="gd-icon-wrap">
+        <div class="gd-pulse"></div>
+        <div class="gd-pulse gd-pulse-2"></div>
+        <svg width="58" height="58" viewBox="0 0 64 64" fill="none">
+          <defs>
+            <linearGradient id="gdLogoGrad" x1="18" y1="6" x2="46" y2="58" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="100%" stop-color="#22c55e" />
+            </linearGradient>
+          </defs>
+          <path d="M32 6C32 6 14 27 14 40C14 49.941 22.059 58 32 58C41.941 58 50 49.941 50 40C50 27 32 6 32 6Z" fill="url(#gdLogoGrad)" />
+          <path d="M32 28L23 37H28.5V48H35.5V37H41L32 28Z" fill="#000000" />
+        </svg>
+      </div>
+      <p class="gd-title">GlassDrop</p>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

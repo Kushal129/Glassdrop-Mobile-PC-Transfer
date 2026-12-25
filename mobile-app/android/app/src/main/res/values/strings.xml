@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GlassDrop</string>
+    <string name="title_activity_main">GlassDrop</string>
+    <string name="package_name">com.glassdrop.app</string>
+    <string name="custom_url_scheme">com.glassdrop.app</string>
+</resources>
