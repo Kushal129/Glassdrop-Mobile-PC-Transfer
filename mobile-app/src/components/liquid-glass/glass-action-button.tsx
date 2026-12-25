@@ -2,9 +2,10 @@ import { Button } from '@ui-sdk/react/button'
 import { useEffect, useRef, useState, type ComponentProps, type MouseEvent, type ReactNode } from 'react'
 
 import { playConnectSweep } from '@/lib/sweep-fx'
-import type { GlassMaterial } from './glass-layer'
-import type { GlassSurface } from './glass-surface'
-import type { SWEEP, SweepFrom } from './glass-sweep'
+export type GlassMaterial = 'clear' | 'tinted'
+export type GlassSurface = 'hybrid' | 'liquid' | 'frosted'
+export type SweepFrom = 'top' | 'bottom' | 'left' | 'right' | 'center'
+export type SWEEP = Record<string, unknown>
 
 export type GlassActionState = 'idle' | 'pending' | 'success'
 
@@ -17,7 +18,7 @@ export type GlassActionSweep = {
   /** Kept for API compatibility. */
   colors?: readonly string[] | null
   /** Kept for API compatibility. */
-  tune?: Partial<typeof SWEEP>
+  tune?: Partial<SWEEP>
 }
 
 export type GlassActionButtonProps = {

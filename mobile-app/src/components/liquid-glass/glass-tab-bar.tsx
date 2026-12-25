@@ -1,8 +1,8 @@
 import { Tabs, TabsList, TabsPanel, TabsTab } from '@ui-sdk/react/tabs'
 import type { ComponentProps, CSSProperties, ReactNode } from 'react'
 
-import type { GlassOptics } from './glass-layer'
-import type { GlassSurface } from './glass-surface'
+export type GlassOptics = Record<string, unknown>
+export type GlassSurface = 'hybrid' | 'liquid' | 'frosted'
 
 export type GlassTabBarItem<T extends string> = {
   value: T

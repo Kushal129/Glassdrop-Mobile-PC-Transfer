@@ -18,5 +18,6 @@ desktop-server/history.json
 desktop-server/codex-report.txt
 *.log
 *.tmp
+*.tsbuildinfo
 .DS_Store
 Thumbs.db
